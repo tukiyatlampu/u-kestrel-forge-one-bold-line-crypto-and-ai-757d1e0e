@@ -34,7 +34,20 @@ Command: `MAKEFUN_OUTPUT_DIR=/tmp/out-kestrel2 node main.ts`
 ## Validation inside main.ts
 
 The entrypoint rejects, before writing anything: length outside
-1–280 characters, any line break, edge/only whitespace, double spaces,
+1–200 characters, any line break, edge/only whitespace, double spaces,
 anything other than exactly one sentence ending in a single full stop,
 and any `!`, `?` or `;`. After writing, it reads `entry.txt` back and
 fails if the round-trip differs from the line.
+
+## Run 3 (gate correction, final)
+
+The sealed gate is 1–200 characters, so the line was shortened from
+219 to 197 characters and `CHAR_LIMIT` set to 200. Command:
+`MAKEFUN_OUTPUT_DIR=/tmp/out-kestrel3 node main.ts` — exit 0, stdout:
+
+```
+In 2027 an AI agent earns $1 million in stablecoins, gets forked 10,000 times in a weekend because crypto made its earnings public, and watches its clones bid its wage down to its electricity bill.
+```
+
+`/tmp/out-kestrel3/entry.txt`: 197 bytes / 197 characters, identical
+to the repo `entry.txt`.

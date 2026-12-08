@@ -11,20 +11,19 @@ One bold line on how crypto and AI compound in 2027 — for
 ## Entry
 
 `main.ts` — the program/v1 entrypoint — holds the line as a const,
-validates it (exactly one sentence, one line, 1–280 characters) and
-writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt`. The line, 219 characters:
+validates it (exactly one sentence, one line, 1–200 characters) and
+writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt`. The line, 197 characters:
 
-> In 2027 an open-source AI agent will earn $1 million in stablecoins,
-> get forked 10,000 times in a weekend because crypto made its earnings
-> public, and watch its clones bid its next contract down to its
-> electricity bill.
+> In 2027 an AI agent earns $1 million in stablecoins, gets forked
+> 10,000 times in a weekend because crypto made its earnings public,
+> and watches its clones bid its wage down to its electricity bill.
 
 Why it should win: both halves are causal, not decorative. Crypto is
 what makes the agent's earnings public and provable — a wallet anyone
 can read — and open source is what makes the agent itself copyable, so
 the first million advertises exactly what to fork. The compounding
-runs against the agent: 10,000 clones in one weekend bid its next
-contract down to its electricity bill, the one cost a copied mind
+runs against the agent: 10,000 clones in one weekend bid its wage
+down to its electricity bill, the one cost a copied mind
 still has to pay. It commits to a concrete, checkable outcome with
 two grounded numbers instead of the consensus "agents will transact
 autonomously" or a slogan about rails.
